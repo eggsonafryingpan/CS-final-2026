@@ -1,0 +1,51 @@
+{
+  "https://en.wikipedia.org/api/rest_v1/page/summary/Girls_Band_Cry": {
+    "type": "standard",
+    "title": "Girls Band Cry",
+    "displaytitle": "<i>Girls Band Cry</i>",
+    "namespace": {
+      "id": 0,
+      "text": ""
+    },
+    "wikibase_item": "Q123937666",
+    "titles": {
+      "canonical": "Girls_Band_Cry",
+      "normalized": "Girls Band Cry",
+      "display": "<i>Girls Band Cry</i>"
+    },
+    "pageid": 75610678,
+    "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/d/db/Girls_Band_Cry_key_visual.jpg",
+      "width": 266,
+      "height": 375
+    },
+    "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/d/db/Girls_Band_Cry_key_visual.jpg",
+      "width": 266,
+      "height": 375
+    },
+    "lang": "en",
+    "dir": "ltr",
+    "revision": "1354712006",
+    "tid": "d891966e-5240-11f1-b1ed-2ad49b6ff915",
+    "timestamp": "2026-05-17T22:36:29Z",
+    "description": "Japanese anime television series",
+    "description_source": "local",
+    "content_urls": {
+      "desktop": {
+        "page": "https://en.wikipedia.org/wiki/Girls_Band_Cry",
+        "revisions": "https://en.wikipedia.org/wiki/Girls_Band_Cry?action=history",
+        "edit": "https://en.wikipedia.org/wiki/Girls_Band_Cry?action=edit",
+        "talk": "https://en.wikipedia.org/wiki/Talk:Girls_Band_Cry"
+      },
+      "mobile": {
+        "page": "https://en.wikipedia.org/wiki/Girls_Band_Cry",
+        "revisions": "https://en.wikipedia.org/wiki/Special:History/Girls_Band_Cry",
+        "edit": "https://en.wikipedia.org/wiki/Girls_Band_Cry?action=edit",
+        "talk": "https://en.wikipedia.org/wiki/Talk:Girls_Band_Cry"
+      }
+    },
+    "extract": "Girls Band Cry , abbreviated as GaruKura (ガルクラ), is an original Japanese anime television series created and produced by Toei Animation. The series is part of a multimedia project that began in 2023 in collaboration with Agehasprings and Universal Music Japan, with music being the focus. It aired from April to June 2024. A mobile game developed by DONUTS GAMES Inc titled Girls Band Cry First Riff  is in development, and an action-platformer Windows game titled Momoka (wo) Wasshoi , inspired by the anime series, was released in September 2025.",
+    "extract_html": "<p><i><b>Girls Band Cry</b></i><span style=\"font-weight:normal\"> </span>, abbreviated as <i><b>GaruKura</b></i><span style=\"font-weight:normal\"> (ガルクラ)</span>, is an original Japanese anime television series created and produced by Toei Animation. The series is part of a multimedia project that began in 2023 in collaboration with Agehasprings and Universal Music Japan, with music being the focus. It aired from April to June 2024. A mobile game developed by DONUTS GAMES Inc titled <i><b>Girls Band Cry First Riff</b></i><span style=\"font-weight:normal\"> </span> is in development, and an action-platformer Windows game titled <i><b>Momoka (wo) Wasshoi</b></i><span style=\"font-weight:normal\"> </span>, inspired by the anime series, was released in September 2025.</p>"
+  }
+}
